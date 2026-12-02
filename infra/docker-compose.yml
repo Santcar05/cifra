@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres:18
+    image: postgres:19
     container_name: cifra-postgres
     environment:
       POSTGRES_DB: cifra
